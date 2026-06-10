@@ -1,0 +1,22 @@
+[project]
+name = "studio-dentistico-favia"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Felice Favia",email = "felicefavia56@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<3.14.0"
+dependencies = [
+    "chainlit (>=2.11.1,<3.0.0)",
+    "openai (>=1.14.0)",
+    "python-dotenv (>=1.2.2,<2.0.0)",
+    "resend (>=2.30.1,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "studio_dentistico_favia", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
